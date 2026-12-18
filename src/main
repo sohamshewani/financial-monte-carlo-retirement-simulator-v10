@@ -1,0 +1,12 @@
+from finance import calculate_investment_growth
+from simulation import run_simulation
+from tax import apply_tax
+from reporting import generate_report
+
+
+def run_simulator(initial_investment: float, years: int) -> float:
+    investment_growth = calculate_investment_growth(initial_investment, years)
+    final_amount = run_simulation(investment_growth)
+    net_amount = apply_tax(final_amount)
+    report = generate_report(final_amount, net_amount)
+    return net_amount, report

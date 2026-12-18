@@ -1,0 +1,4 @@
+# Python 3.8 or higher is required
+numpy>=1.19.0
+pandas>=1.0.0
+pytest>=6.0.0

@@ -1,0 +1,10 @@
+import unittest
+
+from main import run_simulator
+
+
+class TestRunner(unittest.TestCase):
+    def test_run_simulator(self):
+        # Assuming a simple test case
+        result = run_simulator()
+        self.assertIsNotNone(result)
